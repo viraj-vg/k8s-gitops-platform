@@ -135,6 +135,14 @@ func main() {
 		c.JSON(http.StatusOK, topology)
 	})
 
+	r.GET("/version", func(c *gin.Context) {
+                v := os.Getenv("APP_VERSION")
+		if v == "" {
+			v = "1.0.0"
+		}
+		c.JSON(http.StatusOK, gin.H{"service": "catalog", "version": v})
+	})
+
 	srv := &http.Server{
 		Addr:    ":" + strconv.Itoa(config.Port),
 		Handler: r,
