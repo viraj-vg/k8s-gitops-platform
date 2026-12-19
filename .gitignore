@@ -1,8 +1,25 @@
+# Old applications
 apps/old/
+
+# Python
 .venv/
 __pycache__/
+
+# Node.js
 node_modules/
+
+# Build files
 target/
+
+# Terraform
 .terraform/
 *.tfstate
 *.tfstate.*
+*.tfvars
+*.tfplan
+tfplan
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
